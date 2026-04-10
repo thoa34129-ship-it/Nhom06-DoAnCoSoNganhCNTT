@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\xuanloc\\Game\\Do an Game an Trom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|d:\\xuanloc\\game\\do an game an trom\\assets\\tainguyen\\scripts\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|solutionrelative:assets\\tainguyen\\scripts\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|D:\\xuanloc\\Game\\Do an Game an Trom\\assets\\tainguyen\\scripts\\quanlynhac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|solutionrelative:assets\\tainguyen\\scripts\\quanlynhac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|D:\\xuanloc\\Game\\Do an Game an Trom\\assets\\tainguyen\\scripts\\levelselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|solutionrelative:assets\\tainguyen\\scripts\\levelselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\MenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\MenuController.cs",
+              "ToolTip": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\MenuController.cs",
+              "RelativeToolTip": "Assets\\Tainguyen\\Scripts\\MenuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T09:29:50.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuanLyNhac.cs",
+              "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\QuanLyNhac.cs",
+              "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\QuanLyNhac.cs",
+              "ToolTip": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\QuanLyNhac.cs",
+              "RelativeToolTip": "Assets\\Tainguyen\\Scripts\\QuanLyNhac.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAmwEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T08:35:00.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LevelSelect.cs",
+              "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\LevelSelect.cs",
+              "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\LevelSelect.cs",
+              "ToolTip": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\LevelSelect.cs",
+              "RelativeToolTip": "Assets\\Tainguyen\\Scripts\\LevelSelect.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T08:35:00.202Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

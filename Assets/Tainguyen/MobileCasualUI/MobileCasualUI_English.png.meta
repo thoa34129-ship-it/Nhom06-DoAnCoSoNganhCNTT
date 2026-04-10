@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: daf7225ebab255d4a959e07e873f889a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3008190984888997540
+    second: StartScreenUI_English_0
+  - first:
+      213: 6979515248877195231
+    second: StartScreenUI_English_1
+  - first:
+      213: -319519014315133529
+    second: StartScreenUI_English_2
+  - first:
+      213: 2656542436477474151
+    second: StartScreenUI_English_3
+  - first:
+      213: -380494228501672702
+    second: StartScreenUI_English_4
+  - first:
+      213: 8152067212914699263
+    second: StartScreenUI_English_5
+  - first:
+      213: -1981850821183815731
+    second: StartScreenUI_English_6
+  - first:
+      213: -59138864732947475
+    second: StartScreenUI_English_7
+  - first:
+      213: -6987101947483236519
+    second: StartScreenUI_English_8
+  - first:
+      213: 547953266422817410
+    second: StartScreenUI_English_9
+  - first:
+      213: -6762942376793097560
+    second: StartScreenUI_English_10
+  - first:
+      213: 2264779713812796364
+    second: StartScreenUI_English_11
+  - first:
+      213: 2238675969303761308
+    second: StartScreenUI_English_12
+  - first:
+      213: -9127662796499019603
+    second: StartScreenUI_English_13
+  - first:
+      213: 4190205707188476091
+    second: StartScreenUI_English_14
+  - first:
+      213: 842957905757592314
+    second: StartScreenUI_English_15
+  - first:
+      213: -6535470298125929666
+    second: StartScreenUI_English_16
+  - first:
+      213: -242341738407171392
+    second: StartScreenUI_English_17
+  - first:
+      213: 1909364051936485279
+    second: StartScreenUI_English_18
+  - first:
+      213: 4804628868203931697
+    second: StartScreenUI_English_19
+  - first:
+      213: -6887247249234277296
+    second: StartScreenUI_English_20
+  - first:
+      213: 4760156452296295130
+    second: StartScreenUI_English_21
+  - first:
+      213: 7551537782098130961
+    second: StartScreenUI_English_22
+  - first:
+      213: 1898633792922515878
+    second: StartScreenUI_English_23
+  - first:
+      213: 4392544792745490216
+    second: StartScreenUI_English_24
+  - first:
+      213: -7290554030698017314
+    second: StartScreenUI_English_25
+  - first:
+      213: 1298824923521069816
+    second: StartScreenUI_English_26
+  - first:
+      213: 7266747592905488396
+    second: StartScreenUI_English_27
+  - first:
+      213: 2611673007426955919
+    second: StartScreenUI_English_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: StartScreenUI_English_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 213
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59a821cc32c046d0800000000000000
+      internalID: -3008190984888997540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 212
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf4fb9c3283cd060800000000000000
+      internalID: 6979515248877195231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_2
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 213
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a573cc3627d09bf0800000000000000
+      internalID: -319519014315133529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_3
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 210
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7659df0654fedd420800000000000000
+      internalID: 2656542436477474151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 213
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d421fd38638baf0800000000000000
+      internalID: -380494228501672702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_5
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 227
+        width: 60
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffba3ea40f5f12170800000000000000
+      internalID: 8152067212914699263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_6
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 227
+        width: 60
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfb58dad2d0f74e0800000000000000
+      internalID: -1981850821183815731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_7
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 227
+        width: 60
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb3c2f0485ed2ff0800000000000000
+      internalID: -59138864732947475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_8
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 224
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95752da4cc3d80f90800000000000000
+      internalID: -6987101947483236519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_9
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 155
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282a5a6b798ba9700800000000000000
+      internalID: 547953266422817410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_10
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 155
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aabfca6db33522a0800000000000000
+      internalID: -6762942376793097560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_11
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 155
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc39250862d1e6f10800000000000000
+      internalID: 2264779713812796364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_12
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 155
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91dd8ddeef511f10800000000000000
+      internalID: 2238675969303761308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_13
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 182
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da890290c07045180800000000000000
+      internalID: -9127662796499019603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_14
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 180
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb898c8d3e9962a30800000000000000
+      internalID: 4190205707188476091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_15
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 181
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afad945cfb9c2bb00800000000000000
+      internalID: 842957905757592314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_16
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 119
+        width: 164
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e337618e3685d45a0800000000000000
+      internalID: -6535470298125929666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_17
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 159
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca6dff097703acf0800000000000000
+      internalID: -242341738407171392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_18
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 159
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f139e2d7c6f7a10800000000000000
+      internalID: 1909364051936485279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_19
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 111
+        width: 65
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138e1e6ef787da240800000000000000
+      internalID: 4804628868203931697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_20
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 110
+        width: 65
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05cca15fd159b60a0800000000000000
+      internalID: -6887247249234277296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_21
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 110
+        width: 65
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2876ea2197f0240800000000000000
+      internalID: 4760156452296295130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_22
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 63
+        width: 53
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11876e16a937cc860800000000000000
+      internalID: 7551537782098130961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_23
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 12
+        width: 164
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9f2b1106d495a10800000000000000
+      internalID: 1898633792922515878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_24
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 63
+        width: 93
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827369f573475fc30800000000000000
+      internalID: 4392544792745490216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_25
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 63
+        width: 53
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddc3707cbfb2da90800000000000000
+      internalID: -7290554030698017314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_26
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 11
+        width: 93
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f2b5efe26a560210800000000000000
+      internalID: 1298824923521069816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_27
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 11
+        width: 53
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c087e835f6ca8d460800000000000000
+      internalID: 7266747592905488396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StartScreenUI_English_28
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 11
+        width: 53
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ae82553c68e3420800000000000000
+      internalID: 2611673007426955919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3d655329ddd7dcf4bbaa208487bffe25
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      StartScreenUI_English_0: -3008190984888997540
+      StartScreenUI_English_1: 6979515248877195231
+      StartScreenUI_English_10: -6762942376793097560
+      StartScreenUI_English_11: 2264779713812796364
+      StartScreenUI_English_12: 2238675969303761308
+      StartScreenUI_English_13: -9127662796499019603
+      StartScreenUI_English_14: 4190205707188476091
+      StartScreenUI_English_15: 842957905757592314
+      StartScreenUI_English_16: -6535470298125929666
+      StartScreenUI_English_17: -242341738407171392
+      StartScreenUI_English_18: 1909364051936485279
+      StartScreenUI_English_19: 4804628868203931697
+      StartScreenUI_English_2: -319519014315133529
+      StartScreenUI_English_20: -6887247249234277296
+      StartScreenUI_English_21: 4760156452296295130
+      StartScreenUI_English_22: 7551537782098130961
+      StartScreenUI_English_23: 1898633792922515878
+      StartScreenUI_English_24: 4392544792745490216
+      StartScreenUI_English_25: -7290554030698017314
+      StartScreenUI_English_26: 1298824923521069816
+      StartScreenUI_English_27: 7266747592905488396
+      StartScreenUI_English_28: 2611673007426955919
+      StartScreenUI_English_3: 2656542436477474151
+      StartScreenUI_English_4: -380494228501672702
+      StartScreenUI_English_5: 8152067212914699263
+      StartScreenUI_English_6: -1981850821183815731
+      StartScreenUI_English_7: -59138864732947475
+      StartScreenUI_English_8: -6987101947483236519
+      StartScreenUI_English_9: 547953266422817410
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
