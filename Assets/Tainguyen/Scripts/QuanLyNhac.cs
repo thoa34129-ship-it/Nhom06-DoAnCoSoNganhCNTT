@@ -11,7 +11,7 @@ public class QuanLyNhac : MonoBehaviour
     public AudioClip nhacMenu;
     public AudioClip nhacTrongGame;
 
-    private AudioSource loaNhacNen;
+    public AudioSource loaNhacNen;
 
     void Awake()
     {

@@ -116,7 +116,6 @@ public class GameManager : MonoBehaviour
             khungThongBaoUI.SetActive(false);
         }
     }
-    // ===============================================
 
     public void CongDiem()
     {
@@ -212,14 +211,27 @@ public class GameManager : MonoBehaviour
         else if (tenManHienTai == "Map2")
         {
             PlayerPrefs.SetInt("Map3_Unlocked", 1);
+            Debug.Log("--> Đã mở khóa Map 3!");
         }
+        else if (tenManHienTai == "Map3")
+        {
+            PlayerPrefs.SetInt("Map4_Unlocked", 1);
+            Debug.Log("--> Đã mở khóa Map 4!");
+        }
+        else if (tenManHienTai == "Map4")
+        {
+    
+            Debug.Log("--> Hoàn thành Map 4! Phá đảo game!");
+        }
+        
         else
         {
-            Debug.LogWarning("Tên màn chơi [" + tenManHienTai + "] không khớp với code (Map1/Map2) nên không mở khóa map tiếp theo.");
+            Debug.LogWarning("Tên màn chơi [" + tenManHienTai + "] không khớp với code nên không mở khóa map tiếp theo.");
         }
 
         PlayerPrefs.Save();
     }
+   
 
     public void ChoiLaiTuDau()
     {

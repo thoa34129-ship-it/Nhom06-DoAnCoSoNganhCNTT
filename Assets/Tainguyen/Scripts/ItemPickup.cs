@@ -53,7 +53,7 @@ public class ItemPickup : MonoBehaviour
 
     void ThucHienNhatDo()
     {
-      
+
         Vector3 viTriNo = transform.position;
         SpriteRenderer hinhAnh = GetComponent<SpriteRenderer>();
         if (hinhAnh == null) hinhAnh = GetComponentInChildren<SpriteRenderer>();
@@ -68,7 +68,7 @@ public class ItemPickup : MonoBehaviour
             if (vaCham != null) viTriNo = vaCham.bounds.center;
         }
 
-       
+
         if (amThanhNhat != null)
         {
             Vector3 viTriTaiNghe = Camera.main.transform.position;
@@ -85,7 +85,6 @@ public class ItemPickup : MonoBehaviour
         {
             if (laChiaKhoa == true)
             {
-            
                 Debug.Log("Đã lụm được Chìa Khóa!");
                 GameManager.soLuongChiaKhoa++;
 
@@ -96,9 +95,8 @@ public class ItemPickup : MonoBehaviour
 
                 GameManager.instance.HienThongBaoNhatKhoa();
             }
-           
             else if (laLockpick == true)
-            
+            { 
                 Debug.Log("Đã lụm được Lockpick!");
                 GameManager.soLuongLockpick++;
 
@@ -111,9 +109,8 @@ public class ItemPickup : MonoBehaviour
             }
             else
             {
-                
                 Debug.Log("Đã chôm: " + gameObject.name);
-                GameManager.instance.CongDiem(); 
+                GameManager.instance.CongDiem();
             }
         }
         else
@@ -121,7 +118,6 @@ public class ItemPickup : MonoBehaviour
             Debug.LogError("Lỗi: Không tìm thấy GameManager!");
         }
 
-       
         Destroy(gameObject);
     }
 }

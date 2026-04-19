@@ -7,7 +7,7 @@ public class NPC_Controller : MonoBehaviour
   
     public enum TrangThai { TuanTra, KiemTraHienTruong, QuanSat, RuotDuoi }
     public TrangThai trangThaiHienTai = TrangThai.TuanTra;
-    // ===================================
+ 
 
     [Header("1. Cài đặt chung")]
     public float tocDoDiTuan = 2f;
