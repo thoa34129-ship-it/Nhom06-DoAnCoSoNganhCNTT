@@ -38,25 +38,22 @@ public class CameraGiamSat : MonoBehaviour
         mesh = new Mesh();
         meshFilter.mesh = mesh;
 
-        // Tạo material mới để đổi màu độc lập
+  
         Material mat = new Material(Shader.Find("Sprites/Default"));
         mat.color = mauAnToan;
         meshRenderer.material = mat;
 
-        // Lấy góc xoay hiện tại bạn chỉnh bằng tay trong Unity làm tâm
+
         gocGoc = transform.localEulerAngles.z;
     }
 
-    // Thay đoạn Update cũ bằng đoạn này
+   
     void Update()
     {
         if (daThua) return;
 
-        // Dùng Sin giúp chuyển động mượt và luôn lấy gocGoc làm tâm
-        // steering sẽ dao động đều từ -gocQuetMax đến +gocQuetMax
         float steering = Mathf.Sin(Time.time * tocDoQuet) * gocQuetMax;
 
-        // Gán trực tiếp góc xoay
         transform.localRotation = Quaternion.Euler(0, 0, gocGoc + steering);
 
         VeTamNhin();
@@ -111,7 +108,6 @@ public class CameraGiamSat : MonoBehaviour
         if (daThua) return;
         daThua = true;
 
-        // ĐÃ SỬA: Thêm .color để gán màu chính xác
         meshRenderer.material.color = mauBaoDong;
 
         if (hieuUngChopDo != null) hieuUngChopDo.StartFlashing();

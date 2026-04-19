@@ -3,7 +3,11 @@
   "WorkspaceRootPath": "D:\\xuanloc\\Game\\Do an Game an Trom\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|D:\\xuanloc\\Game\\Do an Game an Trom\\assets\\tainguyen\\scripts\\fieldofview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|D:\\xuanloc\\Game\\Do an Game an Trom\\assets\\tainguyen\\scripts\\exitpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|solutionrelative:assets\\tainguyen\\scripts\\exitpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|d:\\xuanloc\\game\\do an game an trom\\assets\\tainguyen\\scripts\\fieldofview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|solutionrelative:assets\\tainguyen\\scripts\\fieldofview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -27,7 +31,7 @@
       "RelativeMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|solutionrelative:assets\\tainguyen\\scripts\\tunap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|d:\\xuanloc\\game\\do an game an trom\\assets\\tainguyen\\scripts\\npc controlller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|D:\\xuanloc\\Game\\Do an Game an Trom\\assets\\tainguyen\\scripts\\npc controlller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|solutionrelative:assets\\tainguyen\\scripts\\npc controlller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -59,10 +63,6 @@
       "RelativeMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|solutionrelative:assets\\tainguyen\\scripts\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|D:\\xuanloc\\Game\\Do an Game an Trom\\assets\\tainguyen\\scripts\\exitpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|solutionrelative:assets\\tainguyen\\scripts\\exitpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|D:\\xuanloc\\Game\\Do an Game an Trom\\assets\\tainguyen\\scripts\\quanlynhac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1EAA460E-A5E7-DDA9-6ADB-68F7701A5360}|Assembly-CSharp.csproj|solutionrelative:assets\\tainguyen\\scripts\\quanlynhac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -78,11 +78,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 12,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "TuNap.cs",
               "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\TuNap.cs",
               "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\TuNap.cs",
@@ -90,12 +90,11 @@
               "RelativeToolTip": "Assets\\Tainguyen\\Scripts\\TuNap.cs",
               "ViewState": "AgIAADgAAAAAAAAAAAAwwAoAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T23:00:13.54Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-11T23:00:13.54Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "MinigameCachKhoa.cs",
               "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\MinigameCachKhoa.cs",
               "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\MinigameCachKhoa.cs",
@@ -103,12 +102,11 @@
               "RelativeToolTip": "Assets\\Tainguyen\\Scripts\\MinigameCachKhoa.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T23:00:13.55Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-11T23:00:13.55Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "LevelSelect.cs",
               "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\LevelSelect.cs",
               "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\LevelSelect.cs",
@@ -120,7 +118,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "QuanLyCua.cs",
               "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\QuanLyCua.cs",
               "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\QuanLyCua.cs",
@@ -132,7 +130,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "NPC Controlller.cs",
               "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\NPC Controlller.cs",
               "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\NPC Controlller.cs",
@@ -140,12 +138,11 @@
               "RelativeToolTip": "Assets\\Tainguyen\\Scripts\\NPC Controlller.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAJAAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T23:00:13.544Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-11T23:00:13.544Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "ItemPickup.cs",
               "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\ItemPickup.cs",
               "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\ItemPickup.cs",
@@ -153,12 +150,11 @@
               "RelativeToolTip": "Assets\\Tainguyen\\Scripts\\ItemPickup.cs",
               "ViewState": "AgIAAEEAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T23:00:13.55Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-11T23:00:13.55Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "IntroManager.cs",
               "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\IntroManager.cs",
               "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\IntroManager.cs",
@@ -170,7 +166,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "FieldOfView.cs",
               "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\FieldOfView.cs",
               "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\FieldOfView.cs",
@@ -183,7 +179,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "DangerFlash.cs",
               "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\DangerFlash.cs",
               "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\DangerFlash.cs",
@@ -195,7 +191,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "playController.cs",
               "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\playController.cs",
               "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\playController.cs",
@@ -207,7 +203,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Teleport.cs",
               "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\Teleport.cs",
               "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\Teleport.cs",
@@ -215,12 +211,11 @@
               "RelativeToolTip": "Assets\\Tainguyen\\Scripts\\Teleport.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T23:00:13.543Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-11T23:00:13.543Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "GameManager.cs",
               "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\GameManager.cs",
               "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\GameManager.cs",
@@ -228,12 +223,24 @@
               "RelativeToolTip": "Assets\\Tainguyen\\Scripts\\GameManager.cs",
               "ViewState": "AgIAAL4AAAAAAAAAAAAUwDAAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T23:00:13.555Z",
+              "WhenOpened": "2026-04-11T23:00:13.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExitPoint.cs",
+              "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\ExitPoint.cs",
+              "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\ExitPoint.cs",
+              "ToolTip": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\ExitPoint.cs",
+              "RelativeToolTip": "Assets\\Tainguyen\\Scripts\\ExitPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T23:00:13.557Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "CaiDatAmThanh.cs",
               "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\CaiDatAmThanh.cs",
               "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\CaiDatAmThanh.cs",
@@ -258,18 +265,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "ExitPoint.cs",
-              "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\ExitPoint.cs",
-              "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\ExitPoint.cs",
-              "ToolTip": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\ExitPoint.cs",
-              "RelativeToolTip": "Assets\\Tainguyen\\Scripts\\ExitPoint.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-11T23:00:13.557Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
               "Title": "MenuController.cs",
               "DocumentMoniker": "D:\\xuanloc\\Game\\Do an Game an Trom\\Assets\\Tainguyen\\Scripts\\MenuController.cs",
               "RelativeDocumentMoniker": "Assets\\Tainguyen\\Scripts\\MenuController.cs",
