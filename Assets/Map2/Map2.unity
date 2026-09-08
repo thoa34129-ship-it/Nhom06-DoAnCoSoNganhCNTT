@@ -25777,9 +25777,9 @@ GameObject:
   m_Component:
   - component: {fileID: 1528893712}
   - component: {fileID: 1528893711}
+  - component: {fileID: 1528893708}
   - component: {fileID: 1528893710}
   - component: {fileID: 1528893709}
-  - component: {fileID: 1528893708}
   - component: {fileID: 1528893707}
   - component: {fileID: 1528893706}
   - component: {fileID: 1528893705}
@@ -26264,7 +26264,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 27.67, y: 0}
+  m_AnchoredPosition: {x: 27.669983, y: 0}
   m_SizeDelta: {x: -877.6, y: -433.05}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1596930536
@@ -33226,6 +33226,7 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1856683870}
+  - {fileID: 1528893712}
   - {fileID: 1783528209}
   - {fileID: 2122469171}
   - {fileID: 738240623}
@@ -33239,4 +33240,3 @@ SceneRoots:
   - {fileID: 1170490643}
   - {fileID: 1209234533}
   - {fileID: 2056844790}
-  - {fileID: 1528893712}

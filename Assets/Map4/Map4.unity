@@ -49286,7 +49286,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   banKinh: 6
-  gocNhin: 40
+  gocNhin: 80
   soLuongTia: 100
   layerPlayer:
     serializedVersion: 2

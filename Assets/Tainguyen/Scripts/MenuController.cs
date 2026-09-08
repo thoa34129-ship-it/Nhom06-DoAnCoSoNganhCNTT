@@ -39,4 +39,11 @@ public class MenuController : MonoBehaviour
         Time.timeScale = 1f;
         SceneManager.LoadScene("MenuChinh");
     }
+
+    public void XoaDuLieuGame()
+    {
+        PlayerPrefs.DeleteAll();
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        Debug.Log("Đã xóa sạch dữ liệu!");
+    }
 }

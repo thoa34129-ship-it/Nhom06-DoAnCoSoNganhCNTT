@@ -33,3 +33,12 @@ sysinfo.txt
 # Builds
 *.apk
 *.unitypackage
+
+# Visual Studio / IDE cache
+.vs/
+.idea/
+.vscode/
+
+# Unity user settings
+/[Uu]ser[Ss]ettings/
+
